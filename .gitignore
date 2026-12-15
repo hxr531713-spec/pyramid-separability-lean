@@ -1,0 +1,11 @@
+/.lake/
+/.setup/
+/.venv/
+__pycache__/
+*.py[cod]
+/docs/paper/*.aux
+/docs/paper/*.log
+/docs/paper/*.out
+/docs/paper/*.bbl
+/docs/paper/*.blg
+/docs/paper/*.synctex.gz
